@@ -1,0 +1,8 @@
+
+
+first_number=input("ckoose a number between 1 - 9 :")
+first_number=int(first_number)
+first_number = (first_number) * 2
+print(first_number)
+
+
