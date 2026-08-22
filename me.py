@@ -1,14 +1,22 @@
 
 
-first_number=input("ckoose a number between 1 - 9 :")
+first_number=input("ckoose a random number :")
 first_number=int(first_number)
-first_number = first_number * 2
-print(first_number)
+number = first_number
+# number *= 2
+# #  number = number*2
+# number += 8
+# number += first_number
+# number -=2
+# number /=3
+# number -=first_number
+# number *=4
+# print(number)
 
-# or you can use the following code:
-# first_number = input("ckoose a number between 1 - 9 :")
-# print(int(first_number)*2)
-# __________________________________________________________
+
+print((((((number*2)+8)+first_number-2)/3)-first_number)*4)
+
+
 
 
 
